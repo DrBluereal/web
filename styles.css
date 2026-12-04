@@ -1,0 +1,84 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f8fb;
+  --ink: #17202b;
+  --muted: #5b6b7c;
+  --line: #dde5ee;
+  --accent: #0b6e99;
+  --card: #ffffff;
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+}
+header.site {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+header.site .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; letter-spacing: .2px; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--accent); }
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: .95rem;
+  margin-left: 18px;
+}
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+main { padding: 40px 0 56px; }
+article {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 36px 40px;
+}
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 6px; }
+h2 { font-size: 1.2rem; margin: 32px 0 10px; }
+p, li { font-size: 1rem; }
+ul { padding-left: 22px; }
+.updated { color: var(--muted); font-size: .9rem; margin: 0 0 24px; }
+a { color: var(--accent); }
+.contact {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: .95rem;
+  color: var(--muted);
+}
+footer.site {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .85rem;
+  padding: 20px 0 28px;
+}
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px 24px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.card:hover { border-color: var(--accent); }
+.card strong { display: block; margin-bottom: 6px; color: var(--accent); }
+.card span { color: var(--muted); font-size: .95rem; }
+@media (max-width: 640px) {
+  article { padding: 26px 22px; }
+  .cards { grid-template-columns: 1fr; }
+  nav a { margin: 0 14px 0 0; }
+}
